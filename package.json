@@ -1,0 +1,37 @@
+{
+  "name": "@nikhil-prabhu/fortune",
+  "version": "1.0.0",
+  "description": "A NodeJS port of the classic UNIX `fortune` command",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "expoerts": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "fortune",
+    "quotes",
+    "unix",
+    "terminal",
+    "random"
+  ],
+  "author": "Nikhil Prabhu <nikhilprabhu98@gmail.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2"
+  }
+}
